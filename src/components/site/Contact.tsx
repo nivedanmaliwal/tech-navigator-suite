@@ -15,9 +15,8 @@ export function Contact() {
 
   const contacts = [
     { icon: Mail, label: "General", value: "info@autopilottech.in", href: "mailto:info@autopilottech.in" },
-    { icon: Mail, label: "Accounts", value: "accounts@autopilottech.in", href: "mailto:accounts@autopilottech.in" },
-    { icon: Phone, label: "Phone", value: "+91 00000 00000", href: "tel:+910000000000" },
-    { icon: MapPin, label: "Office", value: "India", href: "#" },
+    { icon: Phone, label: "Phone", value: "+91 918949-438748", href: "tel:+918949438748" },
+    { icon: MapPin, label: "Office", value: "401,4th floor , Swojas House , Prabhat Road , Pune 411004", href: "#" },
   ];
 
   return (
