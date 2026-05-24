@@ -12,7 +12,7 @@ export function About() {
     <Section
       id="about"
       eyebrow="About"
-      title={<>A consulting partner built for <span className="text-gradient">operational reliability</span>.</>}
+      title={<>A consulting partner built forr <span className="text-gradient">operational reliability</span>.</>}
       description="Auto Pilot Tech supports organizations with consulting, operational services, and technology solutions designed to keep modern businesses running smoothly. We focus on practical outcomes — clear processes, dependable systems, and steady execution."
     >
       <div className="grid gap-6 md:grid-cols-3">
