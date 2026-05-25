@@ -12,28 +12,28 @@ import { Section } from "./Section";
 const services = [
   {
     icon: Cpu,
-    title: "Technology Consulting",
-    desc: "Advisory on architecture, tooling, and technology roadmaps tailored to your operational realities.",
+    title: "Technology Staffing",
+    desc: "Specialized hiring support for software engineers, IT professionals, and technology teams across modern business environments.",
   },
   {
     icon: Workflow,
-    title: "Business Process Solutions",
-    desc: "Streamline workflows, eliminate friction, and build processes that scale with the business.",
+    title: "Vendor-Based Talent Sourcing",
+    desc: "Access to curated candidate pipelines through staffing vendors, sourcing partners, and operational hiring ecosystems.",
   },
   {
     icon: LifeBuoy,
-    title: "IT Support Services",
-    desc: "Dependable, responsive IT support — keeping systems, teams, and operations running.",
+    title: "Recruitment Process Support",
+    desc: "End-to-end coordination across sourcing, screening, interview scheduling, and candidate management.",
   },
   {
     icon: Settings2,
     title: "Operational Consulting",
-    desc: "Operational reviews and structured improvements that strengthen day-to-day performance.",
+    desc: "Business process support and operational improvements aligned with workforce scaling and execution efficiency.",
   },
   {
     icon: Compass,
-    title: "Strategic Technology Solutions",
-    desc: "Long-term technology strategy that aligns systems, vendors, and teams with business goals.",
+    title: "Strategic Workforce Solutions",
+    desc: "Long-term staffing partnerships designed around project delivery, operational continuity, and business growth.",
   },
 ];
 

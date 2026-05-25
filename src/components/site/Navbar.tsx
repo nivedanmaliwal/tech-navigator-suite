@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
-
+import logo from "@/assets/tech_connect-removebg-preview copy.png";
 const links = [
   { href: "#about", label: "About" },
   { href: "#services", label: "Services" },
@@ -25,15 +25,19 @@ export function Navbar() {
       initial={{ y: -20, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5 }}
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled ? "glass border-b border-border" : "bg-transparent"
-      }`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "glass border-b border-border" : "bg-transparent"
+        }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
         <a href="#home" className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-md bg-gradient-to-br from-primary to-accent shadow-glow">
+          {/* <div className="flex h-9 w-9 items-center justify-center rounded-md bg-gradient-to-br from-primary to-accent shadow-glow">
             <span className="text-sm font-bold text-primary-foreground">A</span>
-          </div>
+          </div> */}
+          <img
+            src={logo}
+            alt="Auto Pilot Tech"
+            className="h-10 w-auto"
+          />
           <span className="text-base font-semibold tracking-tight">
             Auto Pilot <span className="text-muted-foreground">Tech</span>
           </span>

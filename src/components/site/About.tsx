@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 import { Section } from "./Section";
 
 const points = [
-  "Operational excellence as a discipline, not a buzzword.",
-  "Pragmatic technology choices aligned with business outcomes.",
-  "Long-term partnerships with measurable, dependable delivery.",
+  "We focus on technology staffing and operational hiring support tailored to modern businesses.",
+  "Our sourcing process extends beyond traditional job portals through strategic vendor partnerships and curated talent networks.",
+  "Every candidate pipeline is filtered according to technical, operational, and cultural requirements specific to each client.",
 ];
 
 export function About() {
@@ -12,9 +12,8 @@ export function About() {
     <Section
       id="about"
       eyebrow="About"
-      title={<>A consulting partner built forr <span className="text-gradient">operational reliability</span>.</>}
-      description="Auto Pilot Tech supports organizations with consulting, operational services, and technology solutions designed to keep modern businesses running smoothly. We focus on practical outcomes — clear processes, dependable systems, and steady execution."
-    >
+      title={<>A consulting partner built for <span className="text-gradient">operational reliability</span>.</>}
+      description="Auto Pilot Tech And Innovation Consultancy Private Limited is a technology staffing and consulting company established in 2021. We support organizations with curated hiring solutions, workforce partnerships, and operational consulting designed for long-term business scalability."    >
       <div className="grid gap-6 md:grid-cols-3">
         {points.map((p, i) => (
           <motion.div

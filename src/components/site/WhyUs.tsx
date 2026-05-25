@@ -1,27 +1,26 @@
 import { motion } from "framer-motion";
 import { ShieldCheck, MessagesSquare, Layers, Target } from "lucide-react";
 import { Section } from "./Section";
-
 const features = [
   {
     icon: ShieldCheck,
-    title: "Professional Approach",
-    desc: "Structured engagements, clear deliverables, and consistent quality across every project.",
+    title: "Tailored Candidate Filtering",
+    desc: "Every profile is reviewed against technical, operational, and business-specific requirements before submission.",
   },
   {
     icon: MessagesSquare,
-    title: "Reliable Communication",
-    desc: "Direct, timely updates and a single point of accountability throughout the engagement.",
+    title: "Direct Coordination",
+    desc: "Clear communication and structured hiring coordination throughout the staffing lifecycle.",
   },
   {
     icon: Layers,
-    title: "Scalable Solutions",
-    desc: "Architectures and processes built to grow with your team, customers, and operations.",
+    title: "Beyond Traditional Job Portals",
+    desc: "We source through vendor partnerships, talent ecosystems, referrals, and curated staffing channels — not just public job postings.",
   },
   {
     icon: Target,
-    title: "Business-Focused Execution",
-    desc: "Every recommendation is grounded in measurable business outcomes, not technology for its own sake.",
+    title: "Business-Aligned Hiring",
+    desc: "Our focus is not just filling positions, but supporting long-term operational and project success.",
   },
 ];
 

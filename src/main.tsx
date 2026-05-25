@@ -10,6 +10,7 @@ import { Services } from "./components/site/Services";
 import { WhyUs } from "./components/site/WhyUs";
 import { Contact } from "./components/site/Contact";
 import { Footer } from "./components/site/Footer";
+import { CompanyInfo } from "./components/site/CompanyInfo";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
       <main>
         <Hero />
         <About />
+        <CompanyInfo />
         <Services />
         <WhyUs />
         <Contact />

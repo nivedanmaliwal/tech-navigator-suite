@@ -6,18 +6,38 @@ import { Section } from "./Section";
 export function Contact() {
   const [submitted, setSubmitted] = useState(false);
 
-  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
+ const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  e.preventDefault();
+
+  const form = e.target as HTMLFormElement;
+
+  const formData = new FormData(form);
+
+  const response = await fetch("https://formspree.io/f/xredayvz", {
+    method: "POST",
+    body: formData,
+    headers: {
+      Accept: "application/json",
+    },
+  });
+
+  if (response.ok) {
     setSubmitted(true);
+    form.reset();
+
     setTimeout(() => setSubmitted(false), 3500);
-    (e.target as HTMLFormElement).reset();
-  };
+  } else {
+    alert("Something went wrong. Please try again.");
+  }
+};
 
   const contacts = [
-    { icon: Mail, label: "General", value: "info@autopilottech.in", href: "mailto:info@autopilottech.in" },
+    { icon: Mail, label: "Business Inquiries", value: "info@autopilottech.in", href: "mailto:info@autopilottech.in" },
     { icon: Phone, label: "Phone", value: "+91 918949-438748", href: "tel:+918949438748" },
-    { icon: MapPin, label: "Office", value: "401,4th floor , Swojas House , Prabhat Road , Pune 411004", href: "#" },
+    { icon: MapPin, label: "Office", value: "401, 4th Floor, Swojas House, Prabhat Road, Pune, Maharashtra 411004", href: "#" },
   ];
+
+  
 
   return (
     <Section

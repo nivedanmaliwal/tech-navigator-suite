@@ -30,21 +30,42 @@ export function Hero() {
         >
           <span className="glass inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium tracking-wide text-muted-foreground">
             <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-            Technology Consulting & Business Solutions
+            Specialized Technology
+            Staffing & Workforce Solutions
           </span>
 
           <h1 className="mt-8 text-5xl font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-            <span className="text-gradient">Technology Consulting</span>
+            <span className="text-gradient">Specialized Technology</span>
             <br />
-            <span className="text-foreground/90">& Business Solutions</span>
+            <span className="text-foreground/90">Staffing & Workforce Solutions</span>
           </h1>
 
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-            Supporting modern businesses with reliable consulting, operational,
-            and technology-driven solutions.
+            Helping companies scale faster through curated technology talent,
+            staffing partnerships, and operational hiring support. We work
+            beyond traditional job portals by leveraging vendor ecosystems,
+            strategic sourcing networks, and tailored candidate filtering
+            processes.
           </p>
+          <div className="mt-8 flex flex-wrap gap-3 text-xs text-muted-foreground">
+            <span className="glass rounded-full px-4 py-2">
+              Established 2021
+            </span>
 
+            <span className="glass rounded-full px-4 py-2">
+              Technology Staffing
+            </span>
+
+            <span className="glass rounded-full px-4 py-2">
+              Vendor Network Driven
+            </span>
+
+            <span className="glass rounded-full px-4 py-2">
+              Talent Acquisition Support
+            </span>
+          </div>
           <div className="mt-10 flex flex-wrap gap-4">
+
             <a
               href="#contact"
               className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all hover:shadow-glow"
