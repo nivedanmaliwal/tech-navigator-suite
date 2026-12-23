@@ -33,7 +33,7 @@ export function Contact() {
 
   const contacts = [
     { icon: Mail, label: "Business Inquiries", value: "info@autopilottech.in", href: "mailto:info@autopilottech.in" },
-    { icon: Phone, label: "Phone", value: "+91 918949-438748", href: "tel:+918949438748" },
+    { icon: Phone, label: "Phone", value: "+91 86190-54603", href: "tel:+9186190-54603" },
     { icon: MapPin, label: "Office", value: "401, 4th Floor, Swojas House, Prabhat Road, Pune, Maharashtra 411004", href: "#" },
   ];
 
